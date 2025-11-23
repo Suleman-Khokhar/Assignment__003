@@ -1,0 +1,27 @@
+Start Program
+      ↓
+Ask user to select mode (1–5)
+      ↓
+Create the correct SearchEngine object
+      ↓
+Start timer
+      ↓
+Load dataset.txt
+      ↓
+For each URL:
+    - fetch page
+    - extract words
+    - for each word:
+          engine.insert(word, url)
+      ↓
+Stop timer and show "loading time"
+      ↓
+Ask user for a search word
+      ↓
+Start search timer
+      ↓
+results = engine.search(word)
+      ↓
+Stop timer
+      ↓
+Print results + time

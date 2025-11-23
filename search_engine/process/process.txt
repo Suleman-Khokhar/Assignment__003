@@ -1,0 +1,46 @@
+
+┌──(anonymous㉿kali)-[~/Documents/Assignment_003]
+└─$ source venv/bin/activate  
+
+
+Now I need to start building the search engine project. Let me create a task list to organize the work:
+
+Create the dataset.txt file with all the Wikipedia URLs
+
+Install necessary Python packages (requests, beautifulsoup4)
+
+Create a web scraper utility to fetch and parse Wikipedia pages
+
+Implement the Linked List data structure
+
+Implement the Binary Search Tree (BST) data structure
+
+Implement the AVL Tree data structure
+
+Implement the Hash Table data structure
+
+Implement the Trie data structure
+
+Create the main.py with the interactive menu and timing
+
+Test all data structures
+
+Add the bonus feature (frequency-based ranking)
+
+Let me start by creating the task list and then begin implementation.
+
+Perfect! Let me create a comprehensive search engine project for you. I'll build this step-by-step with all five data structures and a clean workflow.
+
+I need to create the project structure. Let me start by:
+
+Creating dataset.txt with all URLs
+Creating a project structure with folders for data structures
+Installing the necessary packages
+Let me create the dataset.txt file and start building the project.
+
+Good, packages are installed. Now I need to create the web scraper utility and all the data structures. Let me start creating the files:
+
+First, create a web scraper utility
+Then create each data structure implementation
+Finally create the main.py
+Let me create these files in parallel where possible.
